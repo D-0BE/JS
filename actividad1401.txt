@@ -1,0 +1,10 @@
+var es el método tradicional para declarar variables
+let es un comando que gestiona la sobreescritura de variables y previene errores de duplicidad
+
+Impacto de ES2015:
+Se introdujeron nuevas formas de declaración: let (evitar la sobreescritura accidental)
+y const (valores que no permiten reasignación).
+
+Estandarización y modernización al programa: marcó el inicio de ciclos de lanzamientos anuales para los
+estándares de JavaScript y permitió que los elementos actuales soporten características más
+robustas de programación (programación orientada a objetos y funcional).
